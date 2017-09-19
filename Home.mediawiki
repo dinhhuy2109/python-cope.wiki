@@ -1,5 +1,8 @@
 Welcome to the python-cope wiki!
 
+== What is 'cope'? ==
+'cope' is a python package for dealing with uncertainties in pose estimation. 'cope' provides tools to represent, manipulate, estimate and reduce uncertainties in robotics systems.
+
 == Basic usage and examples ==
 * [[SO(3), SE(3) functionalities]]
 * [[On the covariance of X in the AX=XB]]
