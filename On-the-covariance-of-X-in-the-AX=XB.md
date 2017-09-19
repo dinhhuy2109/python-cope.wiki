@@ -19,7 +19,7 @@ import pickle
 import matplotlib.pyplot as plt
 ```
 
-Then, input As, Bs and their covariance matrices.
+Then, input As, Bs and their covariance matrices. For this example, let's use the data set in /examples folder
 ```python
 # Read data files
 filename = "data/pattern_tfs"
