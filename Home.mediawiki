@@ -5,4 +5,4 @@ Welcome to the python-cope wiki!
 * [[On the covariance of X in the AX=XB]]
 * [[Touch-based localization in cluttered environments]]
 
-== Upcoming ==
+== Upcoming features==
