@@ -1,7 +1,7 @@
 # Introduction
-- 'cope' provides many tools for working in the space of rigid-body motions SE(3) and the space of rotation group SO(3), including many mathematics operators using Lie Group and Lie algebra.
+- `cope` provides many tools for working in the space of rigid-body motions SE(3) and the space of rotation group SO(3), including many mathematics operators using `Lie Group` and `Lie algebra`.
 
-- It also includes a python implementation of the following paper-***Timothy D Barfoot and Paul T Furgale, Associating Uncertainty with Three-Dimensional Poses for use in Estimation Problems***. In addition, we extended this framework to the case where poses is seperated into rotation and translation.
+- It also includes a python implementation of the following paper-*`Timothy D Barfoot and Paul T Furgale, Associating Uncertainty with Three-Dimensional Poses for use in Estimation Problems`*. In addition, we extended this framework to the case where poses is `seperated into rotation and translation`.
 
 # Features
 - inverse of a homogeneous transformation
