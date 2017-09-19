@@ -1,8 +1,4 @@
-# Basic usage
-## SO(3), SE(3) functionalities
-
-
-## On the covariance of X in the AX=XB
+# On the covariance of X in the AX=XB
 The classical hand-eye calibration problem consists in identifying the rigidbody
 transformation eTc between a camera mounted on the end-effector of
 a robot and the end-effector itself (see the below figure). The problem is usually framed as the AX=XB problem. In this functionality, we provide a solution not only solving for X but also predicting the covariance of X from those of A and B, where A and B are now randomly perturbed transformation matrices. 
@@ -10,7 +6,7 @@ a robot and the end-effector itself (see the below figure). The problem is usual
 For more details, please refer to the accompanying paper [On the covariance of X in the AX=XB](https://arxiv.org/pdf/1706.03498.pdf).
 
 <p align="center">
-  <img src="medias/hand-eye.png" width="200"/>
+  <img src="https://github.com/dinhhuy2109/python-cope/blob/master/examples/medias/hand-eye.png" width="200"/>
 </p>
 
 The following code snippets shows basic usage of `cope` in finding the covariance of X:
@@ -75,7 +71,7 @@ plt.show(True)
 This figure should appear!It shows the projections of the one-standard-deviation covariance ellipsoids.
 
 <p align="center">
-  <img src="medias/axxb.png" width="400"/>
+  <img src="https://github.com/dinhhuy2109/python-cope/blob/master/examples/medias/axxb.png" width="400"/>
 </p>
 
 For more examples, please see the /examples folder
