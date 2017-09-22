@@ -59,7 +59,7 @@ sigma_desired    = np.diag([1e-6,1e-6,1e-6,1e-6,1e-6,1e-6],0)
 ```
 Finally, use 'cope' to solve for the object pose
 ```python
-estimate = ptcl.RunScalingSeries(mesh,angle_dict, ptcls0, measurements, pos_err, nor_err, M, sigma0, sigma_desired, prune_percentage,dim = 6, visualize = False)
+estimate = ptcl.RunImprovedScalingSeries( mesh, angle_dict, ptcls0, measurements, pos_err, nor_err, M, sigma0, sigma_desired, prune_percentage, dim = 6, visualize = False)
 # Visualization
 ptcl.Visualize(mesh,estimate,measurements)
 ```
